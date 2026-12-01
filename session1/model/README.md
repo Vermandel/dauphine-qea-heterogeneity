@@ -3,7 +3,7 @@
 Ages 20–99, flexible prices, retirement at 65, one asset, endogenous capital, wage and interest rate.
 Put **Dynare 7.x (at least 7.1; 7.2 recommended)** on the MATLAB path, then run from this directory.
 
-Download the seven code files listed below into one folder and run from that folder. MAT results are saved alongside the `.mod` files, with no `results/` subfolder.
+After extracting the [course ZIP](../../README.md), open `session1/model` as the Current Folder in MATLAB and run the code there. MAT results are saved alongside the `.mod` files, with no `results/` subfolder.
 
 ## Files
 
